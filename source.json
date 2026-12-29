@@ -1,0 +1,23 @@
+{
+  "name": "Brazil · Ethanol feedstock",
+  "hosts": [
+    "www.gov.br"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "br_ethanol_feedstock",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "BR_ETHANOL_FEEDSTOCK.csv",
+          "BR_ETHANOL_FEEDSTOCK_PRODUCTION.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
